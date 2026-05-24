@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">SimpleAlarms</string>
+    <string name="title_add_alarm">Add Alarm</string>
+    <string name="time">Time</string>
+    <string name="label">Label</string>
+    <string name="label_hint">A New Alarm!</string>
+    <string name="days">Days</string>
+    <string name="day_monday">Monday</string>
+    <string name="day_tuesday">Tuesday</string>
+    <string name="day_wednesday">Wednesday</string>
+    <string name="day_thursday">Thursday</string>
+    <string name="day_friday">Friday</string>
+    <string name="day_saturday">Saturday</string>
+    <string name="day_sunday">Sunday</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="alarm_channel_name">Alarms</string>
+    <string name="alarm_channel_desc">Channel for alarm notifications</string>
+</resources>
